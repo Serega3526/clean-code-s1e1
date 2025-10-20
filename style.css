@@ -17,7 +17,7 @@ body {
   font-family: fantasy, cursive;
 }
 
-@media (max-width:768px) {
+@media (max-width: 768px) {
   .about-app {
     text-align: center;
   }
@@ -36,14 +36,14 @@ body {
   display: flex;
 }
 .main-ul {
-  margin:0;
+  margin: 0;
   padding: 0px;
 }
 .main-ul-li, .main-title {
-  list-style:none;
+  list-style: none;
 }
 .main-input,.btn{
-  outline:none;
+  outline: none;
 }
 .btn-add,
 .btn-edit,
@@ -140,14 +140,14 @@ body {
 
 /* Edit Task */
 .task-input {
-  display:none
+  display: none
 }
 
 .edit-mode .task-text {
-  display:inline-block;
-  width:224px
+  display: inline-block;
+  width: 224px
 }
 
 .edit-mode .task-label {
-  display:none;
+  display: none;
 }
