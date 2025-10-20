@@ -39,10 +39,12 @@ body {
   margin: 0;
   padding: 0px;
 }
-.main-ul-li, .main-title {
+.main-ul-li,
+.main-title {
   list-style: none;
 }
-.main-input,.btn{
+.main-input,
+.btn{
   outline: none;
 }
 .btn-add,
