@@ -18,7 +18,8 @@ body {
 }
 
 @media (max-width:768px) {
-  .about-app { text-align: center;
+  .about-app {
+    text-align: center;
   }
 }
 .main {
