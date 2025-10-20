@@ -1,19 +1,68 @@
+<!DOCTYPE html>
 <html>
-<HEAD><title>Todo App</title>
-<link href='https://fonts.googleapis.com/css?family=Lato:300,400,700' rel='stylesheet' type='text/css'>
-<link rel="stylesheet" href="style.css" type="text/css" MEDIA="screen" charset="utf-8">
-</HEAD>
-<body>
-<div class="aaa"><img src="./eisenhower-matrix.jpg"><a class='more_inf' href="https://goal-life.com/page/method/matrix-eisenhower">Want more details&quest;</a></div>
-<div class="centered-main-page-element"><p id='topSectionForAddingElementToList'><label for="new-task">Add Item</label><div class="task-row-wrapper"><input id='new-task'class="task" type="text"><button>Add</button></div>
-</p><h3>Todo</h3>
-<ul id='incompleteTasks'>
-<li><input type='checkbox'><label class="task">Pay Bills</label><input type="text" class="task"><button class="edit">Edit</button><button class="delete"><img src="./remove.svg"></button></li>
-<li class="editMode"><input type="checkbox"><label class="task">Go Shopping</label><input type="text" value="Go Shopping" class="task"><button class='edit'>Save</button><button class="delete"><img src="./remove.svg"></button></li>
-</ul><h3>Completed</h3><ul id="completed-tasks"><li><input type="checkbox" checked><label class="task">See the Doctor</label><input type="text" class="task"><button class="edit">Edit</button><button class="delete"><img src="./remove.svg"></button>
-</li>
-</ul>
-</div>
-<script type="text/javascript" SRC="app.js"></script>
-</body>
+  <head>
+    <title>Todo App</title>
+    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700" rel="stylesheet">
+    <link
+      rel="stylesheet"
+      href="style.css"
+      media="screen"
+      charset="utf-8">
+  </head>
+  <body>
+    <header>
+      <div class="about-app">
+        <img alt="Want more details?" class="about-app-img" src="./eisenhower-matrix.jpg">
+        <a class="about-app-link" href="https://goal-life.com/page/method/matrix-eisenhower">Want more details?</a>
+      </div>
+    </header>
+    <main>
+      <div class="main">
+        <div id="main-add">
+          <h3 class="label-main label-new-task" for="new-task">Add Item</h3>
+          <div class="add-task">
+            <input id="new-task"class="main-input task-text" type="text">
+            <button class="btn btn-add" id="btn-add">Add</button>
+          </div>
+        </div>
+        <h3 class="main-title">Todo</h3>
+        <ul class="main-ul" id="incomplete-tasks">
+          <li class="main-ul-li">
+            <input class="main-input task-checkbox" type="checkbox">
+            <label class="label-main task-label task-text">Pay Bills</label>
+            <input type="text" class="main-input task-input task-text">
+            <button class="btn btn-edit">Edit</button>
+            <button class="btn btn-delete">
+              <img alt="Remove" class="btn-delete-img" src="./remove.svg">
+            </button>
+          </li>
+          <li class="main-ul-li edit-mode">
+            <input class="main-input task-checkbox" type="checkbox">
+            <label class="label-main task-label task-text">Go Shopping</label>
+            <input
+              type="text"
+              value="Go Shopping"
+              class="main-input task-input task-text">
+            <button class="btn btn-edit">Save</button>
+            <button class="btn btn-delete">
+              <img alt="Remove" class="btn-delete-img" src="./remove.svg">
+            </button>
+          </li>
+        </ul>
+        <h3 class="main-title">Completed</h3>
+        <ul class="main-ul" id="completed-tasks">
+          <li class="main-ul-li">
+            <input class="main-input task-checkbox" type="checkbox" checked>
+            <label class="label-main task-label task-text">See the Doctor</label>
+            <input type="text" class="main-input task-input task-text">
+            <button class="btn btn-edit">Edit</button>
+            <button class="btn btn-delete">
+              <img alt="Remove" class="btn-delete-img" src="./remove.svg">
+            </button>
+          </li>
+        </ul>
+      </div>
+    </main>
+    <script src="app.js"></script>
+  </body>
 </html>
